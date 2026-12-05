@@ -1,6 +1,15 @@
 # Home Calculator — 100 separate pages
 
+**Live site: https://easyhomecalculator.com/** — 100 free home calculators, one real page per calculator, with instant results and the formula shown.
+
 Built 2026-11-24 from the source file `~/workspace/ts-spaces/home-calculator/index.html`.
+
+## More from SS & Co
+
+- [Prayer Times](https://prayertimeslive.com/) — prayer times for 39,401 cities
+- [Verse of the Day](https://verseofthedayhub.com/) — a Bible verse every day
+- [GetHeadshotAI](https://getheadshotai.com/) — AI professional headshots from $29
+- [SS & Co Games](https://ssandco.github.io/ss-and-co-games-website/) — 5 free web games
 
 ## What is in this folder
 
@@ -63,14 +72,11 @@ No tools were invented; every page below is one of those 100.
   FAQPage schema with 3 FAQs, "People also search for", 5 related
   calculators and a hub link.
 
-## Not done — needs Sana / the main agent
+## Live status (updated 2026-12-05)
 
-- **NOT published, NOT deployed, no domain bought.** The canonical URLs
-  use `https://easyhomecalculator.com/` as a placeholder — that domain
-  is in Sana's Namecheap cart (unpaid at last check) and must be bought
-  and pointed at a host before these pages go live.
-- Upload this whole folder to the host (free static hosting, e.g. Vercel
-  or GitHub Pages), then submit `sitemap.xml` in Google Search Console.
-- Fill in the GA4 Measurement ID and Search Console verification code
-  (placeholders are marked in every page's `<head>`).
+- **LIVE since 24 Nov 2026** at https://easyhomecalculator.com/ — domain bought via BigRock, free hosting on GitHub Pages, HTTPS on.
+- Google Search Console verified, sitemap submitted (104 URLs discovered).
+- Google Analytics tagged (GA4, property 566729805).
+- AdSense applied 25 Nov 2026 — review pending ("Getting ready"); no ads serving yet.
+- New narrow calculator pages are added every week (10/week from 7 Dec 2026) — see the weekly-new-pages-home schedule.
 - Nothing else in the TrackCE / KDP work was touched by this build.
